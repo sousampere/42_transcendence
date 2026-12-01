@@ -2,6 +2,8 @@
 
 # SorryNotSorry
 
+![Preview](https://github.com/sousampere/sousampere/blob/main/assets/42_transcendence.png?raw=true)
+
 ## Description
 
 **SorryNotSorry** (SNS) is a real-time multiplayer card game website. Players shed their hand by matching the color or value of the top card, using action cards (Skip, Reverse, Draw 2, Wild, Wild Draw 4) to slow down their opponents. The first player with no card left wins.
